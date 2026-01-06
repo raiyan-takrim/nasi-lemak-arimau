@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import menuItems from '@/data/menu-items';
+import menuData from '@/data/menu-items';
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
@@ -14,9 +14,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
     ];
 
+    // Helper to generate slug (must match logic in menu.tsx and page.tsx)
+    const getSlug = (name: string) => name.toLowerCase().replace(/ /g, '-').replace(/[^\w-]+/g, '');
+
     // Dynamic menu item pages
-    const menuItemRoutes = menuItems.map((item) => ({
-        url: `${baseUrl}/menu-item/${item.id}`,
+    // Flatten the categories to get all items
+    const allItems = menuData.menu.flatMap(category => category.items);
+
+    const menuItemRoutes = allItems.map((item) => ({
+        url: `${baseUrl}/menu-item/${getSlug(item.name)}`,
         lastModified: new Date(),
         changeFrequency: 'monthly' as const,
         priority: 0.8,
