@@ -119,7 +119,7 @@ const menuData: MenuData = {
                     "price": 3,
                     "description": "Two Kampung eggs soft-boiled to perfection, seasoned with soy sauce and white pepper.",
                     "historicalContext": "The quintessential Malaysian breakfast protein, originally introduced by Hainanese cooks to cater to British tastes for soft-boiled eggs.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/telur-separuh-masak.png",
                     "recommendedAddOns": [],
                     "tags": ["local", "egg"]
                 },
@@ -146,7 +146,7 @@ const menuData: MenuData = {
                     "price": 4.5,
                     "description": "Toast coated in beaten egg and pan-fried to a savory golden brown.",
                     "historicalContext": "Known locally as 'Roti French' or 'French Toast', this is a localized version of the European dish, often eaten with chili sauce.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/roti-telur.png",
                     "recommendedAddOns": [],
                     "tags": ["roti", "egg"]
                 },
@@ -155,7 +155,7 @@ const menuData: MenuData = {
                     "price": 6,
                     "description": "Crispy toast generously spread with caramelized Lotus Biscoff biscuit spread.",
                     "historicalContext": "A trendy addition from the 2020s, reflecting the global explosion of Biscoff popularity in desserts and cafe culture.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/roti-biscoff.png",
                     "recommendedAddOns": [],
                     "tags": ["dessert", "sweet"]
                 },
@@ -173,7 +173,7 @@ const menuData: MenuData = {
                     "price": 6,
                     "description": "Toast topped with crushed Oreo cookies and sweet condensed milk.",
                     "historicalContext": "A favorite for kids and those with a sweet tooth, adapting the world's most popular cookie into a local teatime snack.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/roti-oreo.png",
                     "recommendedAddOns": [],
                     "tags": ["dessert", "sweet"]
                 },
@@ -182,7 +182,7 @@ const menuData: MenuData = {
                     "price": 8,
                     "description": "Toast with crushed Oreos and melted cheese.",
                     "historicalContext": "Another experimental fusion from the modern 'gorpis' (goreng pisang) cheese trend, mixing chocolatey crunch with creamy saltiness.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/roti-oreo-cheese.png",
                     "recommendedAddOns": [],
                     "tags": ["dessert", "sweet"]
                 },
@@ -191,7 +191,7 @@ const menuData: MenuData = {
                     "price": 5.5,
                     "description": "A ring of toasted bread housing two perfectly cooked sunny-side-up eggs.",
                     "historicalContext": "Traditionally a 'Roti Canai' variation, this toast version mimics the 'bird's nest' look. The concept went viral in Malaysia around 2020.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/roti-sarang-burung.png",
                     "recommendedAddOns": [],
                     "tags": ["roti", "egg"]
                 },
@@ -200,7 +200,7 @@ const menuData: MenuData = {
                     "price": 7.5,
                     "description": "Roti Sarang Burung upgraded with savory toppings like minced meat or sausage.",
                     "historicalContext": "An indulgent upgrade to the viral trend, turning a snack into a hearty meal.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/roti-sarang-burung-special.png",
                     "recommendedAddOns": [],
                     "tags": ["roti", "special"]
                 },
@@ -209,7 +209,7 @@ const menuData: MenuData = {
                     "price": 5.5,
                     "description": "A mix-and-match toast platter fitting for the indecisive eater.",
                     "historicalContext": "Embodying the Malaysian spirit of 'Campur' (mixed), allowing diners to sample multiple flavors in one sitting.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/roti-campur-special.png",
                     "recommendedAddOns": [],
                     "tags": ["roti", "special"]
                 }
@@ -263,7 +263,7 @@ const menuData: MenuData = {
                     "price": 3,
                     "description": "Compressed rice cubes, perfect for dipping in peanut sauce.",
                     "historicalContext": "Originally a way to preserve rice, 'Nasi Himpit' is traditionally served during Hari Raya and is the inseparable best friend of Satay.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/nasi-impit.png",
                     "recommendedAddOns": [],
                     "tags": ["side"]
                 }
@@ -305,7 +305,7 @@ const menuData: MenuData = {
                     "price": 12.9,
                     "description": "Golden battered dory fish fillet served with tartar sauce and fries.",
                     "historicalContext": "Inspired by the British 'Fish and Chips', a dish popularized by colonial presence and now a standard item in Malaysian western stalls.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/crispy-fish-fillet.png",
                     "recommendedAddOns": [],
                     "tags": ["western", "fish"]
                 },
@@ -314,7 +314,7 @@ const menuData: MenuData = {
                     "price": 25.9,
                     "description": "Premium Australian lamb shoulder grilled to perfection with aromatic herbs.",
                     "historicalContext": "Lamb has long been a premium protein in Malaysia. This dish represents the 'upscale' side of Malaysian street western food.",
-                    "picture": "/menu/lamb-shoulder-chop.png",
+                    "picture": "/menu/grilled-australia-lamb-shoulder-chop.png",
                     "recommendedAddOns": [],
                     "tags": ["western", "lamb"]
                 },
@@ -323,7 +323,7 @@ const menuData: MenuData = {
                     "price": 22.9,
                     "description": "The best of both worlds: Spicy Chicken Chop meets Crispy Fish Fillet.",
                     "historicalContext": "A 'Surf and Turf' platter for the hungry diner, combining the most popular fried items on the menu.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/spicy-fried-chicken-fish-combo.png",
                     "recommendedAddOns": [],
                     "tags": ["western", "combo"]
                 }
@@ -337,7 +337,7 @@ const menuData: MenuData = {
                     "price": 16.5,
                     "description": "Spaghetti tossed in a rich, basil-infused creamy green pesto sauce.",
                     "historicalContext": "Pesto originates from Genoa, Italy. This creamy variation is a popular adaptation in Asia, smoothing out the strong basil flavor for local palates.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/creamy-pesto-spaghetti.png",
                     "recommendedAddOns": [],
                     "tags": ["pasta"]
                 },
@@ -355,7 +355,7 @@ const menuData: MenuData = {
                     "price": 14.5,
                     "description": "Spaghetti sautéed with garlic, olive oil, dried chili flakes, and herbs.",
                     "historicalContext": "A Naples classic (Aglio e Olio). In Malaysia, it's often made significantly spicier and includes meat, departing from the simple garlic-oil original.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/aglio-olio-spaghetti.png",
                     "recommendedAddOns": [],
                     "tags": ["pasta", "spicy"]
                 },
@@ -364,7 +364,7 @@ const menuData: MenuData = {
                     "price": 14.5,
                     "description": "Spaghetti served with a hearty, savory tomato and minced chicken meat sauce.",
                     "historicalContext": "Based on the Ragu alla Bolognese from Bologna. The local version typically uses chicken or beef and a sweeter tomato base.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/tomato-bolognese-spaghetti.png",
                     "recommendedAddOns": [],
                     "tags": ["pasta"]
                 }
@@ -378,7 +378,7 @@ const menuData: MenuData = {
                     "price": 10.5,
                     "description": "Fragrant Chinese-style fried rice with egg, mixed vegetables, and chicken.",
                     "historicalContext": "A non-spicy fried rice variant (Yangzhou Fried Rice) brought by Chinese immigrants, known for its 'Wok Hei' (breath of the wok).",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/nasi-goreng-cina.png",
                     "recommendedAddOns": [],
                     "tags": ["rice", "fried"]
                 },
@@ -396,7 +396,7 @@ const menuData: MenuData = {
                     "price": 10.5,
                     "description": "Stir-fried rice enjoyment vermicelli simply seasoned with white pepper and garlic.",
                     "historicalContext": "Despite the name, this white, non-spicy fried noodle dish is a Malaysian staple, often associated with Singapore-style Cantonese cooking.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/bihun-singapore.png",
                     "recommendedAddOns": [],
                     "tags": ["noodle", "fried"]
                 },
@@ -428,7 +428,7 @@ const menuData: MenuData = {
                     "price": 12.5,
                     "description": "Hand-pulled noodles served in a rich, aromatic curry soup.",
                     "historicalContext": "Mee Tarik (Hand-pulled noodle) originates from the Hui Muslims of China (Lanzhou Lamian), now popularized in Malaysia by Chinese-Muslim restaurants.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/mee-tarik-kari-biasa.png",
                     "recommendedAddOns": [],
                     "tags": ["noodle", "curry"]
                 },
@@ -437,7 +437,7 @@ const menuData: MenuData = {
                     "price": 14.5,
                     "description": "Curry hand-pulled noodles topped with spicy squid sambal.",
                     "historicalContext": "A uniquely Malaysian fusion, combining the Chinese hand-pulled noodle technique with the local Malay love for spicy Sambal Sotong.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/mee-tarik-kari-sambal-sotong.png",
                     "recommendedAddOns": [],
                     "tags": ["noodle", "seafood"]
                 },
@@ -446,7 +446,7 @@ const menuData: MenuData = {
                     "price": 12.5,
                     "description": "Dry-tossed hand-pulled noodles with chili oil and savory minced meat sauce.",
                     "historicalContext": "Inspired by 'Chili Pan Mee' and Chinese oil-spilled noodles, this dry noodle dish highlights the texture of the fresh dough.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/spicy-cili-noodle-biasa.png",
                     "recommendedAddOns": [],
                     "tags": ["noodle", "spicy"]
                 },
@@ -455,7 +455,7 @@ const menuData: MenuData = {
                     "price": 15.5,
                     "description": "Spicy dry noodles served with a piece of signature spiced fried chicken.",
                     "historicalContext": "The ultimate protein upgrade to the spicy noodle bowl, featuring the Malaysian favorite Ayam Berempah.",
-                    "picture": "/menu/coming-soon.png",
+                    "picture": "/menu/spicy-cili-noodle-ayam-berempah.png",
                     "recommendedAddOns": [],
                     "tags": ["noodle", "chicken"]
                 },
@@ -477,8 +477,8 @@ const menuData: MenuData = {
                     "name": "Nasi Lemak Ayam Goreng Berempah",
                     "price": 12,
                     "description": "Fragrant coconut rice served with crispy spiced fried chicken, sambal, anchovies, peanuts, and cucumber.",
-                    "historicalContext": "Malaysia's national dish. Folklore tells of a girl named Seri who accidentally spilled coconut milk into boiling rice. When asked 'What did you cook?', she replied 'Nasi le, Mak!' (It's rice, Mom!).",
-                    "picture": "/menu/nasi-lemak-ayam-berempah.png",
+                    "historicalContext": "Nasi lemak originated among Malay farmers before the colonial era as a filling meal made from coconut rice to sustain long working hours. Over time, it evolved into Malaysia’s national dish with various toppings reflecting regional influences.",
+                    "picture": "/menu/nasi-lemak-ayam-goreng-berempah.png",
                     "recommendedAddOns": [],
                     "tags": ["rice", "traditional"]
                 },
@@ -487,7 +487,7 @@ const menuData: MenuData = {
                     "price": 13,
                     "description": "Nasi Lemak paired with tender chicken slow-cooked in rich toasted coconut paste (kerisik) and spices.",
                     "historicalContext": "Rendang originates from the Minangkabau people of West Sumatra. The 'Marandang' slow-cooking technique was historically used to preserve meat for long journeys.",
-                    "picture": "/menu/nasi-lemak-ayam-berempah.png",
+                    "picture": "/menu/nasi-lemak-ayam-rendang.png",
                     "recommendedAddOns": [],
                     "tags": ["rice", "rendang"]
                 },
@@ -496,7 +496,7 @@ const menuData: MenuData = {
                     "price": 13,
                     "description": "Nasi Lemak served with tender squid cooked in a spicy, savory chili gravy.",
                     "historicalContext": "Sambal Sotong is a maritime favorite. The use of dried chilies in sambal predates colonial times, a testament to the region's love for heat.",
-                    "picture": "/menu/nasi-lemak-ayam-berempah.png",
+                    "picture": "/menu/nasi-lemak-sambal-sotong.png",
                     "recommendedAddOns": [],
                     "tags": ["rice", "seafood"]
                 },
@@ -505,7 +505,7 @@ const menuData: MenuData = {
                     "price": 12.5,
                     "description": "Nasi Lemak topped with spicy cockles (blood clams) in sambal.",
                     "historicalContext": "'Kerang' (Cockles) have been a key protein source in the Malay peninsula for centuries. A classic Nasi Lemak accompaniment often found in roadside stalls.",
-                    "picture": "/menu/nasi-lemak-ayam-berempah.png",
+                    "picture": "/menu/nasi-lemak-sambal-kerang.png",
                     "recommendedAddOns": [],
                     "tags": ["rice", "seafood"]
                 }
